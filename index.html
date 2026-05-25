@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Foodbar Catering · Catering boutique para eventos sociales y corporativos · CDMX</title>
+<meta name="description" content="Foodbar Catering Mexico · Catering boutique gourmet para luxury brands y eventos sociales en CDMX. Brunches, paellas, canapés y propuestas a la medida.">
+<meta property="og:title" content="Foodbar Catering · Boutique gourmet · CDMX">
+<meta property="og:description" content="Catering boutique para eventos íntimos desde 25 personas. Brunches, paellas live, canapés y experiencias gastronómicas a la medida.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --olive:#5a6b3f;
+  --olive-deep:#3b4929;
+  --olive-soft:#9aa67e;
+  --olive-mist:#d9dec9;
+  --paper:#f4ede0;
+  --paper-soft:#faf5ea;
+  --paper-warm:#ebe1cb;
+  --cream:#f8f1e2;
+  --burgundy:#7a3140;
+  --burgundy-soft:#a85664;
+  --brass:#a88848;
+  --brass-soft:#d4b774;
+  --brass-deep:#6e5928;
+  --ink:#1a1410;
+  --ink-soft:#332b22;
+  --ink-mute:#7a6f5d;
+  --line:rgba(26,20,16,.12);
+  --line-strong:rgba(26,20,16,.22);
+  --shadow-sm:0 6px 18px rgba(26,20,16,.08);
+  --shadow-md:0 22px 50px -12px rgba(26,20,16,.22);
+  --shadow-lg:0 40px 90px -22px rgba(26,20,16,.34);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;font-feature-settings:"ss01"}
+a{color:inherit;text-decoration:none;transition:color .2s}
+.container{max-width:1280px;margin:0 auto;padding:0 32px}
+.container-narrow{max-width:920px;margin:0 auto;padding:0 32px}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--olive-deep)}
+.divider-line{display:inline-block;width:30px;height:1px;background:currentColor;vertical-align:middle;margin:0 12px;opacity:.5}
+
+/* Announce */
+.announce{background:var(--olive-deep);color:var(--paper);text-align:center;padding:9px 16px;font-size:11.5px;font-family:'JetBrains Mono',monospace;letter-spacing:.22em;text-transform:uppercase}
+.announce strong{color:var(--brass-soft);font-weight:500}
+.announce .sep{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--olive-soft);vertical-align:middle;margin:0 12px}
+
+/* Topbar */
+.topbar{position:sticky;top:0;left:0;right:0;z-index:100;background:rgba(244,237,224,.88);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 32px;max-width:1280px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:14px}
+.logo-mark{width:46px;height:46px;border-radius:50%;background:linear-gradient(155deg,var(--olive) 0%,var(--olive-deep) 100%);display:grid;place-items:center;color:var(--cream);font-family:'Fraunces';font-style:italic;font-weight:500;font-size:22px;letter-spacing:-.02em;box-shadow:0 6px 16px rgba(90,107,63,.32);position:relative}
+.logo-mark::after{content:"";position:absolute;inset:3px;border-radius:50%;border:1px solid rgba(212,183,116,.35)}
+.logo-text{font-family:'Fraunces';font-weight:500;font-size:21px;letter-spacing:-.008em;color:var(--ink);line-height:1}
+.logo-text small{display:block;font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:.28em;color:var(--ink-mute);font-weight:500;margin-top:6px;text-transform:uppercase}
+nav.main{display:flex;gap:32px;align-items:center}
+nav.main a{font-size:13.5px;font-weight:500;color:var(--ink-soft);letter-spacing:.04em}
+nav.main a:hover{color:var(--olive-deep)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:0;font-weight:600;font-size:12px;letter-spacing:.16em;transition:.2s;cursor:pointer;text-transform:uppercase;font-family:'JetBrains Mono',monospace}
+.btn-primary{background:var(--ink);color:var(--cream);border:1px solid var(--ink)}
+.btn-primary:hover{background:transparent;color:var(--ink)}
+.btn-olive{background:var(--olive-deep);color:#fff;border:1px solid var(--olive-deep)}
+.btn-olive:hover{background:var(--ink);border-color:var(--ink)}
+.btn-burgundy{background:var(--burgundy);color:#fff;border:1px solid var(--burgundy)}
+.btn-burgundy:hover{background:var(--ink);border-color:var(--ink)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line-strong)}
+.btn-ghost:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.btn-ig{background:#000;color:#fff;border:1px solid #000}
+.btn-ig:hover{background:transparent;color:var(--ink)}
+
+/* Hero */
+.hero{padding:90px 0 100px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-220px;right:-180px;width:680px;height:680px;background:radial-gradient(circle,rgba(154,166,126,.32) 0%,transparent 65%);pointer-events:none}
+.hero::after{content:"";position:absolute;bottom:-160px;left:-100px;width:480px;height:480px;background:radial-gradient(circle,rgba(168,136,72,.22) 0%,transparent 65%);pointer-events:none}
+.hero .container{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.hero h1{font-family:'Fraunces';font-weight:400;font-size:clamp(48px,6.4vw,92px);line-height:.97;letter-spacing:-.025em;color:var(--ink);margin:24px 0 28px}
+.hero h1 em{font-style:italic;color:var(--burgundy);font-weight:500}
+.hero .sub{font-size:18.5px;color:var(--ink-soft);max-width:540px;line-height:1.75;margin-bottom:38px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:50px}
+.hero-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:34px;border-top:1px solid var(--line)}
+.meta-num{font-family:'Fraunces';font-style:italic;font-size:42px;font-weight:500;color:var(--olive-deep);letter-spacing:-.02em;line-height:1}
+.meta-num sup{font-size:18px;color:var(--olive);margin-left:2px;font-weight:500}
+.meta-lbl{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-mute);margin-top:10px;font-weight:500;line-height:1.5}
+
+.hero-visual{position:relative;aspect-ratio:4/5;border-radius:0;overflow:hidden;background:linear-gradient(160deg,var(--olive) 0%,var(--olive-deep) 60%,var(--ink) 100%);box-shadow:var(--shadow-lg);border:1px solid var(--olive)}
+.hero-visual::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 22%,rgba(212,183,116,.28) 0%,transparent 55%),radial-gradient(circle at 22% 80%,rgba(154,166,126,.22) 0%,transparent 60%),radial-gradient(2px 2px at 25% 30%,rgba(255,255,255,.4) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 65% 55%,rgba(255,255,255,.3) 0%,transparent 100%)}
+.hero-visual-content{position:absolute;inset:0;padding:50px 42px;display:flex;flex-direction:column;justify-content:space-between;color:var(--paper)}
+.hv-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.hv-badge{background:rgba(244,237,224,.12);backdrop-filter:blur(10px);padding:10px 18px;border-radius:0;font-family:'JetBrains Mono';font-size:10px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--paper);border:1px solid rgba(244,237,224,.18)}
+.hv-status{display:flex;align-items:center;gap:8px;font-family:'JetBrains Mono';font-size:10px;letter-spacing:.18em;color:var(--olive-mist);text-transform:uppercase;font-weight:500}
+.hv-pulse{width:7px;height:7px;border-radius:50%;background:var(--brass-soft);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(212,183,116,.5)}70%{box-shadow:0 0 0 12px rgba(212,183,116,0)}100%{box-shadow:0 0 0 0 rgba(212,183,116,0)}}
+.hv-monogram{position:absolute;top:50%;left:50%;transform:translate(-50%,-55%);font-family:'Fraunces';font-style:italic;font-size:340px;line-height:.6;color:rgba(212,183,116,.16);letter-spacing:-.04em;pointer-events:none;font-weight:500}
+.hv-bottom{position:relative;z-index:1}
+.hv-bottom h3{font-family:'Fraunces';font-size:38px;font-weight:400;line-height:1.06;letter-spacing:-.015em;margin-bottom:14px;font-style:italic}
+.hv-bottom h3 em{font-style:normal;color:var(--brass-soft);font-weight:500}
+.hv-bottom p{font-size:14px;color:rgba(244,237,224,.78);line-height:1.7;max-width:340px}
+.hv-line{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:24px;padding-top:24px;border-top:1px solid rgba(244,237,224,.16);font-family:'JetBrains Mono';font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-soft);font-weight:500}
+.hv-line strong{color:var(--paper);font-weight:500}
+
+/* Manifesto */
+.manifesto{padding:140px 0;background:var(--ink);color:var(--paper);position:relative;overflow:hidden;text-align:center}
+.manifesto::before{content:"";position:absolute;top:50%;left:50%;width:1100px;height:1100px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(168,136,72,.16) 0%,transparent 50%);pointer-events:none}
+.manifesto .container-narrow{position:relative;z-index:1}
+.manifesto .eyebrow{color:var(--brass-soft)}
+.manifesto h2{font-family:'Fraunces';font-weight:400;font-style:italic;font-size:clamp(38px,5vw,66px);line-height:1.16;letter-spacing:-.018em;margin:26px auto 30px;max-width:840px}
+.manifesto h2 em{font-style:normal;color:var(--brass-soft);font-weight:500}
+.manifesto p.lead{font-size:18px;line-height:1.78;color:rgba(244,237,224,.78);max-width:660px;margin:0 auto}
+.manifesto-sign{display:inline-flex;align-items:center;gap:16px;margin-top:40px;font-family:'Fraunces';font-size:22px;font-style:italic;letter-spacing:.04em;color:var(--brass-soft);line-height:1;font-weight:500}
+.manifesto-sign::before,.manifesto-sign::after{content:"";width:48px;height:1px;background:var(--brass);opacity:.5}
+
+/* Section base */
+.section{padding:130px 0}
+.section-head{max-width:820px;margin-bottom:60px}
+.section-head h2{font-family:'Fraunces';font-weight:400;font-size:clamp(38px,4.8vw,62px);line-height:1.04;letter-spacing:-.025em;margin:16px 0 22px;color:var(--ink)}
+.section-head h2 em{font-style:italic;color:var(--burgundy);font-weight:500}
+.section-head p{font-size:17.5px;color:var(--ink-soft);max-width:640px;line-height:1.75}
+
+/* Servicios / Formatos */
+.formatos{background:var(--cream)}
+.fmt-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.fmt-card{background:var(--paper);border:1px solid var(--line);padding:48px 42px;transition:.3s;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.fmt-card::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--brass);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.fmt-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:var(--olive)}
+.fmt-card:hover::before{transform:scaleX(1)}
+.fmt-card .num{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--brass-deep);font-weight:600;margin-bottom:20px;display:flex;align-items:center;gap:10px}
+.fmt-card .num::after{content:"";flex:1;height:1px;background:var(--line)}
+.fmt-card h3{font-family:'Fraunces';font-size:36px;font-weight:500;letter-spacing:-.018em;margin-bottom:14px;color:var(--ink);line-height:1.05;font-style:italic}
+.fmt-card .lead{font-size:15.5px;color:var(--ink-soft);line-height:1.75;margin-bottom:26px}
+.fmt-card ul{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:30px;flex:1;padding-top:20px;border-top:1px solid var(--line)}
+.fmt-card li{display:flex;justify-content:space-between;align-items:flex-start;font-size:14px;color:var(--ink);gap:14px;line-height:1.5}
+.fmt-card li b{font-weight:500;font-family:'Fraunces';font-style:italic;font-size:17px;color:var(--ink);letter-spacing:-.005em}
+.fmt-card li small{display:block;font-size:12px;color:var(--ink-mute);font-weight:400;margin-top:2px;font-family:'Inter';letter-spacing:0}
+.fmt-card .footer-row{display:flex;justify-content:space-between;align-items:center;padding-top:22px;border-top:1px solid var(--line)}
+.fmt-card .min-note{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--olive-deep);font-weight:600}
+.fmt-card .arrow{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--burgundy);font-weight:600}
+.fmt-card .arrow:hover{color:var(--ink)}
+
+/* Eventos */
+.eventos{background:var(--olive-deep);color:var(--paper);position:relative;overflow:hidden}
+.eventos::before{content:"";position:absolute;top:-150px;right:-100px;width:560px;height:560px;background:radial-gradient(circle,rgba(168,136,72,.22) 0%,transparent 60%);pointer-events:none}
+.eventos::after{content:"";position:absolute;bottom:-150px;left:-120px;width:480px;height:480px;background:radial-gradient(circle,rgba(122,49,64,.18) 0%,transparent 60%);pointer-events:none}
+.eventos .container{position:relative;z-index:1}
+.eventos .section-head h2{color:#fff}
+.eventos .section-head h2 em{color:var(--brass-soft)}
+.eventos .section-head p{color:rgba(244,237,224,.7)}
+.eventos .eyebrow{color:var(--brass-soft)}
+.ev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ev-card{background:rgba(244,237,224,.04);border:1px solid rgba(244,237,224,.12);padding:34px 30px;backdrop-filter:blur(8px);transition:.3s;display:flex;flex-direction:column;gap:10px}
+.ev-card:hover{transform:translateY(-3px);border-color:rgba(212,183,116,.4);background:rgba(244,237,224,.06)}
+.ev-card .ev-num{font-family:'Fraunces';font-style:italic;font-size:48px;line-height:.7;color:var(--brass-soft);font-weight:500;letter-spacing:-.025em;margin-bottom:8px}
+.ev-card h4{font-family:'Fraunces';font-size:22px;font-weight:500;color:#fff;letter-spacing:-.008em;line-height:1.1}
+.ev-card p{font-size:14px;color:rgba(244,237,224,.72);line-height:1.7}
+
+/* Filosofía */
+.bands{background:var(--paper-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.band-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.band-card{background:linear-gradient(165deg,var(--olive) 0%,var(--olive-deep) 100%);color:var(--paper);padding:54px 46px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;min-height:340px}
+.band-card.burgundy{background:linear-gradient(165deg,var(--burgundy) 0%,var(--ink) 100%)}
+.band-card::before{content:"";position:absolute;top:-100px;right:-100px;width:280px;height:280px;background:radial-gradient(circle,rgba(255,255,255,.12) 0%,transparent 60%)}
+.band-card .num-big{font-family:'Fraunces';font-style:italic;font-size:90px;line-height:.6;color:rgba(255,255,255,.32);letter-spacing:-.02em;font-weight:500;position:relative;z-index:1}
+.band-card .bot{position:relative;z-index:1}
+.band-card h3{font-family:'Fraunces';font-style:italic;font-size:34px;font-weight:500;letter-spacing:-.018em;line-height:1.1;margin-bottom:14px;color:#fff}
+.band-card h3 em{font-style:normal;color:var(--brass-soft);font-weight:500}
+.band-card p{font-size:15px;line-height:1.7;color:rgba(255,255,255,.78)}
+
+/* Proceso */
+.proceso{background:var(--paper-warm);position:relative;overflow:hidden}
+.proceso::before{content:"";position:absolute;top:-100px;left:-80px;width:380px;height:380px;background:radial-gradient(circle,rgba(154,166,126,.32) 0%,transparent 60%);pointer-events:none}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:54px;position:relative;z-index:1}
+.step{position:relative;padding:38px 28px 32px;background:var(--paper);border:1px solid var(--line);transition:.25s}
+.step:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:var(--brass)}
+.step .step-num{font-family:'Fraunces';font-style:italic;font-size:64px;line-height:.7;color:var(--olive);font-weight:500;letter-spacing:-.04em;margin-bottom:18px}
+.step .label{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-deep);font-weight:600;margin-bottom:14px;display:block}
+.step h4{font-family:'Fraunces';font-weight:500;font-size:22px;margin-bottom:12px;letter-spacing:-.012em;color:var(--ink)}
+.step p{font-size:13.5px;color:var(--ink-soft);line-height:1.7}
+
+/* FAQ */
+.faq{background:var(--cream)}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.faq-item{background:var(--paper);border:1px solid var(--line);padding:30px 32px;transition:.2s}
+.faq-item:hover{border-color:var(--brass);transform:translateX(3px)}
+.faq-item .q{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:14px}
+.faq-item .q-num{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.24em;color:var(--brass-deep);font-weight:600;text-transform:uppercase;flex-shrink:0}
+.faq-item h4{font-family:'Fraunces';font-size:22px;font-weight:500;color:var(--ink);letter-spacing:-.012em;line-height:1.2}
+.faq-item p{font-size:14.5px;color:var(--ink-soft);line-height:1.7}
+
+/* Contacto */
+.contacto{background:var(--paper-soft)}
+.contacto-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:start}
+.v-block{margin-bottom:28px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.v-block:last-child{border-bottom:none}
+.v-block .lbl{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass-deep);font-weight:600;margin-bottom:10px}
+.v-block .val{font-family:'Fraunces';font-size:24px;font-weight:500;color:var(--ink);letter-spacing:-.008em;line-height:1.3}
+.v-block .val.small{font-size:14.5px;font-family:'Inter';font-weight:400;color:var(--ink-soft);margin-top:6px;line-height:1.6}
+.contacto-card{background:var(--paper);border:1px solid var(--line);padding:44px;box-shadow:var(--shadow-sm)}
+.contacto-card h3{font-family:'Fraunces';font-style:italic;font-size:30px;font-weight:500;color:var(--ink);margin-bottom:14px;letter-spacing:-.015em}
+.contacto-card p{color:var(--ink-soft);font-size:15px;line-height:1.7;margin-bottom:30px}
+.contacto-card .btn{width:100%;justify-content:center;padding:16px;font-size:12px;margin-bottom:10px}
+.contacto-card .side-note{font-size:13px;margin-top:18px;color:var(--ink-mute);line-height:1.6;text-align:center;font-family:'JetBrains Mono';letter-spacing:.06em}
+
+/* Footer */
+footer{background:var(--ink);color:rgba(244,237,224,.7);padding:80px 0 32px}
+.foot-grid{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:48px;margin-bottom:54px}
+footer h5{color:var(--paper);font-family:'Fraunces';font-size:18px;font-weight:500;margin-bottom:18px;letter-spacing:-.005em;font-style:italic}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+footer a{font-size:14px;color:rgba(244,237,224,.6)}
+footer a:hover{color:var(--brass-soft)}
+.foot-bot{border-top:1px solid rgba(244,237,224,.12);padding-top:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;font-size:13px;align-items:center}
+.foot-bot-left{font-family:'Fraunces';font-style:italic;font-size:22px;color:var(--paper);line-height:1}
+.foot-bot-right{font-family:'JetBrains Mono';color:rgba(244,237,224,.5);font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+
+.ig-float{position:fixed;bottom:24px;right:24px;z-index:90;width:62px;height:62px;border-radius:50%;background:linear-gradient(45deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);display:grid;place-items:center;box-shadow:0 14px 32px rgba(220,39,67,.4);animation:pulse-ig 2.4s infinite}
+@keyframes pulse-ig{0%{box-shadow:0 0 0 0 rgba(220,39,67,.55),0 14px 32px rgba(220,39,67,.4)}70%{box-shadow:0 0 0 20px rgba(220,39,67,0),0 14px 32px rgba(220,39,67,.4)}100%{box-shadow:0 0 0 0 rgba(220,39,67,0),0 14px 32px rgba(220,39,67,.4)}}
+.ig-float svg{width:30px;height:30px;fill:#fff}
+
+@media (max-width:1080px){
+  .fmt-grid,.band-grid{grid-template-columns:1fr}
+  .ev-grid{grid-template-columns:repeat(2,1fr)}
+  .faq-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr 1fr;gap:36px}
+}
+@media (max-width:900px){
+  .container,.container-narrow{padding:0 22px}
+  nav.main{display:none}
+  .hero{padding:64px 0 70px}
+  .hero-grid{grid-template-columns:1fr;gap:54px}
+  .hero-meta{grid-template-columns:repeat(2,1fr);gap:18px}
+  .meta-num{font-size:30px}
+  .ev-grid{grid-template-columns:1fr;gap:18px}
+  .steps{grid-template-columns:1fr 1fr;gap:18px}
+  .contacto-grid{grid-template-columns:1fr;gap:50px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .section{padding:88px 0}
+  .manifesto,.eventos{padding:88px 0}
+  .topbar-inner{padding:14px 22px}
+}
+@media (max-width:520px){
+  .steps,.foot-grid{grid-template-columns:1fr}
+  .hero-meta{grid-template-columns:1fr;gap:14px}
+}
+</style>
+</head>
+<body>
+
+<div class="announce">
+  <strong>· FOODBAR CATERING MEXICO ·</strong>
+  <span class="sep"></span>
+  Boutique catering · Eventos sociales &amp; luxury brands
+  <span class="sep"></span>
+  Desde 25 invitados
+</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">F</div>
+      <div class="logo-text">Foodbar Catering<small>CATERING BOUTIQUE · CDMX</small></div>
+    </a>
+    <nav class="main">
+      <a href="#formatos">Formatos</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#contacto">Cotizar</a>
+    </nav>
+    <a class="btn btn-primary" href="https://instagram.com/foodbar_catering" target="_blank">
+      Solicitar cotización
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Catering boutique · CDMX<span class="divider-line"></span>Desde 25 invitados</span>
+        <h1>Catering para los momentos que <em>importan</em>.</h1>
+        <p class="sub">Servicio gourmet para luxury brands, eventos sociales íntimos y celebraciones corporativas. Brunches personalizados, paellas en vivo, canapés elegantes y propuestas a la medida — diseñadas plato a plato con tu equipo.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-burgundy" href="https://instagram.com/foodbar_catering" target="_blank">Cotizar tu evento</a>
+          <a class="btn btn-ghost" href="#formatos">Ver formatos</a>
+        </div>
+        <div class="hero-meta">
+          <div><div class="meta-num">25<sup>+</sup></div><div class="meta-lbl">Invitados mínimo</div></div>
+          <div><div class="meta-num">4</div><div class="meta-lbl">Formatos firma</div></div>
+          <div><div class="meta-num">100<sup>%</sup></div><div class="meta-lbl">Menú a la medida</div></div>
+          <div><div class="meta-num">CDMX</div><div class="meta-lbl">Cobertura completa</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hv-monogram">F</div>
+        <div class="hero-visual-content">
+          <div class="hv-top">
+            <div class="hv-badge">Foodbar · Boutique Catering</div>
+            <div class="hv-status"><span class="hv-pulse"></span> Agenda 2026 abierta</div>
+          </div>
+          <div class="hv-bottom">
+            <h3>Cada evento es un <em>menú nuevo</em>.</h3>
+            <p>No usamos catálogo. Diseñamos contigo desde la primera reunión — qué celebran, quiénes vienen y qué quieren que se recuerde.</p>
+            <div class="hv-line">
+              <span>● Luxury brands · Social events</span>
+              <strong>@foodbar_catering</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="manifesto">
+  <div class="container-narrow">
+    <span class="eyebrow">Filosofía</span>
+    <h2>Un buen catering desaparece. La <em>experiencia</em> es lo único que se queda.</h2>
+    <p class="lead">Por eso no pensamos en porciones, pensamos en momentos. La paella humeante en el centro del jardín. El canapé que abre la conversación. El brunch que hace que el evento se alargue una hora más. Lo invisible es lo que distingue al catering boutique del banquete genérico.</p>
+    <div class="manifesto-sign">Foodbar Catering</div>
+  </div>
+</section>
+
+<!-- Formatos -->
+<section class="section formatos" id="formatos">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Formatos firma</span>
+      <h2>Cuatro maneras de <em>servirte</em>.</h2>
+      <p>Cada formato se adapta al estilo y propósito de tu evento. Combinamos varios si tu día lo pide — todos se diseñan a partir de una sola conversación con tu equipo.</p>
+    </div>
+    <div class="fmt-grid">
+
+      <div class="fmt-card">
+        <span class="num">i / Brunch &amp; desayuno</span>
+        <h3>Brunch boutique</h3>
+        <p class="lead">El formato perfecto para activaciones de marca matutinas, presentaciones de producto y reuniones de líderes. Mesa abundante, presentación impecable, café de especialidad incluido.</p>
+        <ul>
+          <li><div><b>Mesa principal</b><small>Frutas, panadería artesanal, charcutería, granola y yogures</small></div></li>
+          <li><div><b>Estación caliente</b><small>Huevos al gusto, omelettes, panqueques o chilaquiles</small></div></li>
+          <li><div><b>Bebidas</b><small>Café de especialidad, jugos prensados, infusiones de hierbas</small></div></li>
+        </ul>
+        <div class="footer-row">
+          <span class="min-note">25 – 80 invitados</span>
+          <a href="https://instagram.com/foodbar_catering" target="_blank" class="arrow">Cotizar →</a>
+        </div>
+      </div>
+
+      <div class="fmt-card">
+        <span class="num">ii / Paella en vivo</span>
+        <h3>Paella live</h3>
+        <p class="lead">Show-cooking estilo mediterráneo. Nuestro chef arma la paella delante de tus invitados, en sartén gigante. Conversación natural mientras se cocina — el evento se vuelve memorable solo.</p>
+        <ul>
+          <li><div><b>Paella firma</b><small>Mariscos, pollo y vegetales · arroz bomba importado</small></div></li>
+          <li><div><b>Acompañamientos</b><small>Pan con tomate, sangría, ensalada mediterránea</small></div></li>
+          <li><div><b>Chef en sitio</b><small>1 chef + 1 asistente durante todo el evento</small></div></li>
+        </ul>
+        <div class="footer-row">
+          <span class="min-note">30 – 120 invitados</span>
+          <a href="https://instagram.com/foodbar_catering" target="_blank" class="arrow">Cotizar →</a>
+        </div>
+      </div>
+
+      <div class="fmt-card">
+        <span class="num">iii / Cocktail &amp; canapés</span>
+        <h3>Canapés elegantes</h3>
+        <p class="lead">El formato más íntimo y elegante. Bocados pequeños diseñados para mantener la conversación fluida. Perfecto para inauguraciones, networking y eventos de marca.</p>
+        <ul>
+          <li><div><b>Selección de canapés</b><small>8 a 12 piezas por persona · combinación fría y caliente</small></div></li>
+          <li><div><b>Estación de quesos</b><small>Curado nacional e importado · maridajes con frutos secos</small></div></li>
+          <li><div><b>Bar de bebidas</b><small>Vinos seleccionados, coctelería de autor opcional</small></div></li>
+        </ul>
+        <div class="footer-row">
+          <span class="min-note">25 – 100 invitados</span>
+          <a href="https://instagram.com/foodbar_catering" target="_blank" class="arrow">Cotizar →</a>
+        </div>
+      </div>
+
+      <div class="fmt-card">
+        <span class="num">iv / Corporativo</span>
+        <h3>Catering empresa</h3>
+        <p class="lead">Soluciones prácticas para oficinas y eventos B2B. Mantenemos la calidad gourmet pero con logística pensada para entrega rápida, opciones dietéticas claras y facturación inmediata.</p>
+        <ul>
+          <li><div><b>Box lunches gourmet</b><small>Empaque individual · proteína + acompañamientos + postre</small></div></li>
+          <li><div><b>Almuerzo ejecutivo</b><small>3 tiempos en buffet o servido en mesa</small></div></li>
+          <li><div><b>Coffee breaks</b><small>Snacks, café, fruta · 2 a 4 servicios por día</small></div></li>
+        </ul>
+        <div class="footer-row">
+          <span class="min-note">25 – 250 invitados</span>
+          <a href="https://instagram.com/foodbar_catering" target="_blank" class="arrow">Cotizar →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Eventos -->
+<section class="section eventos" id="eventos">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Para cada ocasión</span>
+      <h2>Eventos que <em>servimos</em>.</h2>
+      <p>De la activación de marca a la celebración íntima — adaptamos formato, presentación y servicio al tono de cada ocasión.</p>
+    </div>
+    <div class="ev-grid">
+      <div class="ev-card"><div class="ev-num">i</div><h4>Activaciones de marca</h4><p>Lanzamientos, brunches editoriales, eventos de prensa con experiencia gastronómica al nivel de la marca.</p></div>
+      <div class="ev-card"><div class="ev-num">ii</div><h4>Eventos sociales</h4><p>Bodas íntimas, baby showers, baby reveals y celebraciones familiares de 25-100 invitados.</p></div>
+      <div class="ev-card"><div class="ev-num">iii</div><h4>Cumpleaños premium</h4><p>Para los cumpleaños que merecen más que un pastel — formato de cocktail, paella o brunch.</p></div>
+      <div class="ev-card"><div class="ev-num">iv</div><h4>Aniversarios</h4><p>10 años de matrimonio, 25 años de la empresa, 50 años de una familia — momentos que merecen mesa elaborada.</p></div>
+      <div class="ev-card"><div class="ev-num">v</div><h4>Networking corporativo</h4><p>Cocktails de fin de año, eventos de cierre de trimestre, presentaciones a clientes VIP.</p></div>
+      <div class="ev-card"><div class="ev-num">vi</div><h4>Productions &amp; rodajes</h4><p>Catering on-set para producciones audiovisuales, sesiones de foto y rodajes en CDMX. Logística adaptada.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Filosofía bands -->
+<section class="section bands">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Lo que nos distingue</span>
+      <h2>Dos compromisos que no <em>negociamos</em>.</h2>
+      <p>Lo que nos pone en mesa con marcas como las que servimos — y lo que evitamos hacer aunque nos lo pidan.</p>
+    </div>
+    <div class="band-grid">
+
+      <div class="band-card">
+        <div class="num-big">i</div>
+        <div class="bot">
+          <h3>Sin <em>menús de catálogo</em>.</h3>
+          <p>No tenemos PDF de paquetes predefinidos. Cada evento empieza con una llamada o reunión donde diseñamos el menú a partir de tu visión, tu presupuesto y tus invitados. Esto toma más tiempo de nuestro lado — pero es lo que distingue al catering boutique del banquete genérico.</p>
+        </div>
+      </div>
+
+      <div class="band-card burgundy">
+        <div class="num-big">ii</div>
+        <div class="bot">
+          <h3>Calidad antes que <em>volumen</em>.</h3>
+          <p>Tomamos pocos eventos por mes. Trabajamos solo con proveedores que conocemos personalmente. Cada ingrediente que llega a tu mesa pasó por nuestra cocina antes — nada se manda directo del proveedor al evento sin haber sido catado y aprobado por el chef principal.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Proceso -->
+<section class="section proceso" id="proceso">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Cómo trabajamos</span>
+      <h2>De la primera reunión al <em>servicio</em>.</h2>
+      <p>Cuatro etapas claras para que tu evento no tenga sorpresas. Acompañamiento del chef principal en cada paso.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="label">Etapa 01</span>
+        <div class="step-num">i</div>
+        <h4>Briefing</h4>
+        <p>Reunión inicial — virtual o presencial. Hablamos del evento, los invitados, el espacio, el presupuesto y las restricciones dietéticas.</p>
+      </div>
+      <div class="step">
+        <span class="label">Etapa 02</span>
+        <div class="step-num">ii</div>
+        <h4>Propuesta &amp; cata</h4>
+        <p>Te presentamos menú a la medida con presentación visual. Si lo necesitas, organizamos cata para que pruebes antes del evento.</p>
+      </div>
+      <div class="step">
+        <span class="label">Etapa 03</span>
+        <div class="step-num">iii</div>
+        <h4>Producción</h4>
+        <p>Compras directas con productores, preparación en cocina propia, logística de transporte y montaje en el venue.</p>
+      </div>
+      <div class="step">
+        <span class="label">Etapa 04</span>
+        <div class="step-num">iv</div>
+        <h4>Servicio</h4>
+        <p>Equipo de chef + meseros uniformados en tu evento. Servicio impecable, levantamiento total. Tú solo recibes a tus invitados.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Lo que más <em>preguntan</em>.</h2>
+      <p>Dudas más comunes que llegan por DM y formulario. Si tu pregunta no está, escríbenos directo.</p>
+    </div>
+    <div class="faq-grid">
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">01</span><h4>¿Cuál es el mínimo?</h4></div>
+        <p>25 invitados para todos los formatos. Para eventos más pequeños (10-24) tenemos servicio de "chef privado en casa" — pregúntanos por DM.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">02</span><h4>¿Cuánto cuesta?</h4></div>
+        <p>Depende de formato, número de invitados, complejidad del menú y logística. Brunch boutique desde $450 por persona. Paella live desde $550. Canapés desde $400. Cotización exacta tras la primera reunión.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">03</span><h4>¿Con cuánta anticipación?</h4></div>
+        <p>Mínimo 3 semanas para eventos sociales. 2 semanas para corporativos sencillos. Para temporada alta (mayo-junio, noviembre-diciembre) recomendamos 6-8 semanas.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">04</span><h4>¿Restricciones dietéticas?</h4></div>
+        <p>Todas. Vegetariano, vegano, gluten-free, kosher, alergias específicas. Las consideramos en el diseño del menú desde la primera reunión, no como adaptación de último minuto.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">05</span><h4>¿Incluyen meseros?</h4></div>
+        <p>Sí. El equipo incluye chef principal, asistentes de cocina y meseros uniformados según el evento. Loza, cristalería y cubiertos también disponibles (opcional).</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">06</span><h4>¿Facturan?</h4></div>
+        <p>Sí. Facturación fiscal completa para empresas e instituciones. Solicitamos datos al momento de cerrar el contrato.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contacto -->
+<section class="section contacto" id="contacto">
+  <div class="container">
+    <div class="contacto-grid">
+      <div>
+        <span class="eyebrow">Solicitar cotización</span>
+        <h2 style="font-family:'Fraunces';font-size:clamp(36px,4.4vw,56px);font-weight:400;line-height:1.04;letter-spacing:-.022em;margin:14px 0 32px;color:var(--ink)">Hablemos de tu <em style="font-style:italic;color:var(--burgundy);font-weight:500">próximo evento</em>.</h2>
+
+        <div class="v-block">
+          <div class="lbl">Instagram · Canal principal</div>
+          <div class="val">@foodbar_catering</div>
+          <div class="val small">Cotizaciones y reservas · 3.6K comunidad</div>
+        </div>
+        <div class="v-block">
+          <div class="lbl">Cobertura</div>
+          <div class="val">Toda la CDMX</div>
+          <div class="val small">Consultar disponibilidad para Estado de México y eventos destination</div>
+        </div>
+        <div class="v-block">
+          <div class="lbl">Anticipación recomendada</div>
+          <div class="val">3 – 8 semanas</div>
+          <div class="val small">Según formato y temporada</div>
+        </div>
+        <div class="v-block">
+          <div class="lbl">Facturación</div>
+          <div class="val">Fiscal completa</div>
+          <div class="val small">Para empresas e instituciones</div>
+        </div>
+      </div>
+
+      <div class="contacto-card">
+        <h3>Solicita tu cotización</h3>
+        <p>Mándanos por DM: fecha tentativa, número de invitados, formato preferido y tipo de evento. Te respondemos en menos de 48 horas con propuesta inicial.</p>
+        <a class="btn btn-ig" href="https://instagram.com/foodbar_catering" target="_blank">DM en Instagram</a>
+        <a class="btn btn-burgundy" href="https://instagram.com/foodbar_catering" target="_blank">Ver portfolio de eventos</a>
+        <div class="side-note">Respuesta &lt; 48h · Briefing sin compromiso</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px">
+          <div style="width:46px;height:46px;border-radius:50%;background:linear-gradient(155deg,var(--olive) 0%,var(--olive-deep) 100%);display:grid;place-items:center;color:var(--paper);font-family:'Fraunces';font-style:italic;font-size:22px;font-weight:500;letter-spacing:-.02em">F</div>
+          <div style="font-family:'Fraunces';font-weight:500;font-size:21px;color:var(--paper);line-height:1">Foodbar Catering<small style="display:block;font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:.28em;color:rgba(244,237,224,.45);font-weight:500;margin-top:6px;text-transform:uppercase">BOUTIQUE CATERING · CDMX</small></div>
+        </div>
+        <p style="font-size:14px;line-height:1.7;max-width:340px;color:rgba(244,237,224,.55);margin-top:14px">Catering boutique para luxury brands, eventos sociales íntimos y celebraciones corporativas. Diseñamos cada evento contigo — sin catálogo, sin paquetes prefabricados.</p>
+      </div>
+      <div>
+        <h5>Formatos</h5>
+        <ul>
+          <li><a href="#formatos">Brunch boutique</a></li>
+          <li><a href="#formatos">Paella en vivo</a></li>
+          <li><a href="#formatos">Canapés elegantes</a></li>
+          <li><a href="#formatos">Corporativo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Eventos</h5>
+        <ul>
+          <li><a href="#eventos">Activaciones de marca</a></li>
+          <li><a href="#eventos">Eventos sociales</a></li>
+          <li><a href="#eventos">Cumpleaños premium</a></li>
+          <li><a href="#eventos">Productions &amp; rodajes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="https://instagram.com/foodbar_catering" target="_blank">@foodbar_catering</a></li>
+          <li><a href="#contacto">Solicitar cotización</a></li>
+          <li><a href="#proceso">Cómo trabajamos</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <div class="foot-bot-left">Foodbar Catering · © 2026</div>
+      <div class="foot-bot-right">Boutique Catering · Mexico City</div>
+    </div>
+  </div>
+</footer>
+
+<a class="ig-float" href="https://instagram.com/foodbar_catering" target="_blank" aria-label="Instagram">
+  <svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58 0 4.85.07 1.17.05 1.8.25 2.23.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.42.37 1.06.42 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.17-1.06.37-2.23.42-1.27.06-1.65.07-4.85.07s-3.58 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.42-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.17-.42-.37-1.06-.42-2.23C2.17 15.58 2.16 15.2 2.16 12s0-3.58.07-4.85c.05-1.17.25-1.8.42-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.17 1.06-.37 2.23-.42C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.71-2.13 1.38-.67.67-1.08 1.34-1.38 2.13-.3.76-.5 1.64-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.71 1.46 1.38 2.13.67.67 1.34 1.08 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.3 1.46-.71 2.13-1.38.67-.67 1.08-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.3-.79-.71-1.46-1.38-2.13-.67-.67-1.34-1.08-2.13-1.38-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 100 12.32 6.16 6.16 0 000-12.32zm0 10.16a4 4 0 110-8 4 4 0 010 8zm6.41-10.4a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0z"/></svg>
+</a>
+
+</body>
+</html>
